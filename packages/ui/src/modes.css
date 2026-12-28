@@ -7,4 +7,4 @@
  * yellow. Reported to the design system; drop this when 3.0 covers it.
  */
 [data-mode="ink"] .marker { color: var(--yellow-accent); background: none; padding: 0; margin: 0; border-radius: 0; }
-[data-mode="ink"] :lang(zh) .marker, :lang(zh)[data-mode="ink"] .marker { background: none; }
+[data-mode="ink"] .marker:lang(zh):where(:not([data-own-typography], [data-own-typography] *)) { background: none; }
