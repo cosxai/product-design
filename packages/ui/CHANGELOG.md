@@ -1,3 +1,14 @@
+## 1.0.0-alpha.37 (2026-12-28)
+
+- Chinese typography: a subtree marked `data-own-typography` keeps its own
+  type. The `:lang(zh)` rules set the face, leading, tracking and weights on
+  every Chinese element directly, so they also restyled content that is not
+  the app's to style: a document page whose text is marked `lang="zh"`, or
+  any page under a Chinese `<html lang>`, came out with taller lines and
+  lighter bold than its PDF. Put the attribute on the root of such content
+  and set its base type there (it no longer comes from outside). Nothing
+  else changes: the rules keep their specificity.
+
 ## 1.0.0-alpha.36 (2026-11-12)
 
 - ActionBar: clicking an item runs the handler its page registered last, as
